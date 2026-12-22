@@ -1,38 +1,33 @@
-# RailVision
+# RAILVISION
 ## Railway Network Intelligence & Infrastructure Reliability Platform
 
-An advanced railway analytics platform focused on understanding
-railway network performance, passenger demand, service reliability,
-infrastructure availability, and maintenance priorities.
+RailVision is a data analytics project focused on railway passenger demand, infrastructure availability, operational reliability, maintenance review priorities, and demand forecasting.
 
-## Project Objectives
-- Analyse railway station ridership.
-- Evaluate railway service reliability.
-- Study elevator and escalator availability.
-- Identify geographic performance patterns.
-- Develop explainable maintenance priority scores.
-- Explore passenger demand forecasting.
-- Build interactive analytical dashboards.
+### Key Modules
+- Passenger Ridership Analysis
+- Geographic Network Analysis
+- Elevator & Escalator Availability
+- Infrastructure Data Quality Auditing
+- Maintenance Review Priority Model
+- Passenger Demand Forecasting
+- Capacity and Demand Scenario Analysis
+- Interactive Business Intelligence Dashboard
 
-## Technology Stack
-- Python
-- Pandas
-- NumPy
-- SQL
-- PostgreSQL
-- GeoPandas
-- Scikit-learn
-- Power BI
+### Technology Stack
+Python | Pandas | NumPy | SQL | Scikit-learn | Looker Studio | GitHub
 
-## Project Structure
-- config
-- data
-- scripts
-- notebooks
-- sql
-- dashboard
-- models
-- reports
+### Project Structure
+- `data/` – Raw, processed and external datasets
+- `notebooks/` – Analysis notebooks
+- `scripts/` – Python scripts
+- `sql/` – SQL queries
+- `dashboard/` – Dashboard resources
+- `models/` – Analytical models
+- `reports/` – Quality reports and executive summaries
+- `config/` – Project configuration
 
-## Project Status
-Currently in development.
+### Important Notes
+Forecasts and scenario indicators are analytical planning tools, not real-time operational predictions or verified capacity-utilisation measurements.
+
+### Project Status
+Developed as a railway network analytics and infrastructure reliability portfolio project.
