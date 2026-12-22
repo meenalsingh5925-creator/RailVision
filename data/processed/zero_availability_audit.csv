@@ -1,0 +1,11 @@
+month,station_complex_id,station_complex,equipment_count,elevator_count,escalator_count,availability_24h_pct,total_outages,unscheduled_outages,entrapments
+2023-05-01,404,28 St (6),1.0,1.0,0.0,0.0,0.0,0.0,0.0
+2023-04-01,404,28 St (6),1.0,1.0,0.0,0.0,0.0,0.0,0.0
+2023-03-01,404,28 St (6),1.0,1.0,0.0,0.0,0.0,0.0,0.0
+2022-08-01,333,"Wall St (2,3)",2.0,0.0,2.0,0.0,0.0,0.0,0.0
+2022-05-01,57,"W 8 St-NY Aquarium (F,Q)",1.0,0.0,1.0,0.0,1.0,1.0,0.0
+2021-08-01,431,"Intervale Av (2,5)",1.0,0.0,1.0,0.0,1.0,0.0,0.0
+2019-05-01,431,"Intervale Av (2,5)",1.0,0.0,1.0,0.0,1.0,1.0,0.0
+2019-02-01,196,Aqueduct Racetrack (A),1.0,1.0,0.0,0.0,0.0,0.0,0.0
+2019-01-01,196,Aqueduct Racetrack (A),1.0,1.0,0.0,0.0,0.0,0.0,0.0
+2018-12-01,196,Aqueduct Racetrack (A),1.0,1.0,0.0,0.0,0.0,0.0,0.0

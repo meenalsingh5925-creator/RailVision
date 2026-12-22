@@ -1,0 +1,13 @@
+forecast_month,forecast_ridership,lower_scenario_minus_5_pct,upper_scenario_plus_5_pct,scenario_type
+2026-12-01,83291049,79126497.0,87455601.0,"Illustrative sensitivity, not prediction interval"
+2027-01-01,74741768,71004680.0,78478856.0,"Illustrative sensitivity, not prediction interval"
+2027-02-01,70679594,67145614.0,74213574.0,"Illustrative sensitivity, not prediction interval"
+2027-03-01,85438271,81166357.0,89710185.0,"Illustrative sensitivity, not prediction interval"
+2027-04-01,83887913,79693517.0,88082309.0,"Illustrative sensitivity, not prediction interval"
+2027-05-01,84895753,80650965.0,89140541.0,"Illustrative sensitivity, not prediction interval"
+2027-06-01,85295133,81030376.0,89559890.0,"Illustrative sensitivity, not prediction interval"
+2027-07-01,81107587,77052208.0,85162966.0,"Illustrative sensitivity, not prediction interval"
+2027-08-01,78438531,74516604.0,82360458.0,"Illustrative sensitivity, not prediction interval"
+2027-09-01,83185534,79026257.0,87344811.0,"Illustrative sensitivity, not prediction interval"
+2027-10-01,91527905,86951510.0,96104300.0,"Illustrative sensitivity, not prediction interval"
+2027-11-01,81443917,77371721.0,85516113.0,"Illustrative sensitivity, not prediction interval"

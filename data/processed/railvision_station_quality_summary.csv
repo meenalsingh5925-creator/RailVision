@@ -1,0 +1,193 @@
+Station Complex MRN,Station Complex Name,Equipment Type,FULL_AVAILABILITY_WITH_OUTAGES,FULL_AVAILABILITY_ZERO_OUTAGES,LOW_AVAILABILITY_WITH_OUTAGES,LOW_AVAILABILITY_ZERO_OUTAGES,MISSING_AVAILABILITY,ZERO_AVAILABILITY_WITH_OUTAGES,ZERO_AVAILABILITY_ZERO_OUTAGES
+2,Astoria Blvd - Station,Elevator,0,0,308,0,0,0,0
+9,57 St-7 Av - Station,Elevator,0,2,342,0,0,0,0
+10,49 St - Station,Elevator,0,103,0,40,0,0,0
+26,DeKalb Av - Station,Elevator,0,17,378,0,30,4,0
+26,DeKalb Av - Station,Escalator,0,0,274,0,12,0,0
+35,59 St - Station,Elevator,0,3,219,0,0,0,0
+38,86 St - Station,Elevator,0,2,152,0,0,0,0
+39,Bay Ridge-95 St - Station,Elevator,0,0,34,0,0,0,0
+42,Prospect Park - Station,Elevator,0,13,257,0,16,0,0
+44,Church Av - Station,Elevator,0,0,26,0,0,0,0
+51,Kings Hwy - Station,Elevator,0,13,273,0,0,0,0
+54,Sheepshead Bay - Station,Elevator,0,0,20,0,0,0,0
+55,Brighton Beach - Station,Escalator,0,0,143,0,0,0,0
+57,West 8 St-NY Aquarium - Station,Escalator,0,0,142,0,0,1,0
+58,Coney Island-Stillwell Av - Station,Elevator,0,15,254,0,17,0,0
+68,Bay Pkwy - Station,Elevator,0,28,401,0,0,0,0
+71,8th Ave - Station,Elevator,0,2,124,0,0,0,0
+83,Woodhaven Blvd - Station,Elevator,0,2,44,0,0,0,0
+98,Flushing Av - Station,Elevator,0,15,381,0,33,0,0
+101,Marcy Av - Station,Elevator,0,12,256,0,18,0,0
+103,Bowery - Station,Escalator,0,0,143,0,0,0,0
+119,1 Av - Station,Elevator,0,0,152,0,0,0,0
+120,Bedford Av - Station,Elevator,0,0,152,0,0,0,0
+123,Grand St - Station,Elevator,0,1,79,0,0,0,0
+135,Livonia Av - Station,Elevator,0,0,110,0,0,0,0
+143,Inwood-207 St - Station,Elevator,0,8,270,0,8,0,0
+145,190 St - Station,Elevator,0,9,376,0,43,1,0
+146,181 St - Station,Elevator,0,5,463,0,33,0,0
+146,181 St - Station,Escalator,0,3,393,0,29,4,0
+147,175 St - Station,Elevator,0,10,248,0,28,0,0
+151,145 St - Station,Escalator,0,2,268,0,8,8,0
+153,125 St - Station,Elevator,0,13,394,0,22,0,0
+162,50 St - Station,Elevator,0,172,0,114,0,0,0
+162,50 St - Station,Escalator,0,110,0,175,0,0,1
+164,34 St-Penn Station - Station,Elevator,0,10,520,0,42,0,0
+167,W 4 St-Wash Sq - Station,Elevator,0,13,390,0,26,0,0
+167,W 4 St-Wash Sq - Station,Escalator,0,4,269,0,13,0,0
+168,Spring St - Station,Elevator,0,0,12,0,0,0,0
+173,High St - Station,Escalator,0,6,636,0,72,1,0
+175,Hoyt-Schermerhorn - Station,Elevator,0,35,0,66,0,0,0
+181,Utica Av - Station,Elevator,0,7,422,0,0,0,0
+188,Euclid Av - Station,Elevator,0,19,362,0,48,0,0
+192,Rockaway Blvd - Station,Elevator,0,1,11,0,0,0,0
+195,Ozone Park-Lefferts Blvd - Station,Elevator,0,4,210,0,0,0,0
+196,Aqueduct-Racetrack - Station,Elevator,0,76,0,64,0,0,3
+198,Howard Beach-JFK Airport - Station,Elevator,0,661,0,196,0,0,1
+198,Howard Beach-JFK Airport - Station,Escalator,0,405,0,166,0,0,1
+204,Beach 67 St - Station,Elevator,0,0,70,0,0,0,0
+209,Far Rockaway-Mott Av - Station,Elevator,0,11,275,0,0,0,0
+210,Norwood-205 St - Station,Escalator,0,1,142,0,0,0,0
+211,Bedford Pk Blvd - Station,Elevator,0,0,222,0,0,0,0
+212,Kingsbridge Rd - Station,Elevator,0,28,401,0,0,0,0
+215,Tremont Av - Station,Elevator,0,5,97,0,0,0,0
+221,21 St-Queensbridge - Station,Elevator,0,10,383,0,36,0,0
+221,21 St-Queensbridge - Station,Escalator,0,17,761,0,79,1,0
+222,Roosevelt Island - Station,Elevator,0,8,257,0,21,0,0
+222,Roosevelt Island - Station,Escalator,0,11,1376,0,36,7,0
+223,Lexington Av/63 St - Station,Elevator,0,11,858,0,17,0,0
+223,Lexington Av/63 St - Station,Escalator,0,10,1543,0,117,0,0
+224,57 St - Station,Elevator,0,2,10,0,0,0,0
+225,47-50 Sts-Rockefeller Ctr - Station,Elevator,0,12,417,0,0,0,0
+234,East Broadway - Station,Escalator,0,0,143,0,0,0,0
+238,Smith-9 Sts - Station,Escalator,0,6,782,0,61,9,0
+240,7 Av - Station,Elevator,0,1,110,0,0,0,0
+243,Church Av - Station,Elevator,0,20,409,0,0,0,0
+250,Kings Hwy - Station,Elevator,0,3,9,0,0,0,0
+254,Jamaica-179 St - Station,Elevator,0,17,388,0,24,0,0
+258,Briarwood - Station,Elevator,0,3,113,0,0,0,0
+259,Kew Gardens-Union Tpke - Station,Elevator,0,21,408,0,0,0,0
+261,Forest Hills-71 Av - Station,Elevator,0,17,412,0,0,0,0
+269,Northern Blvd - Station,Elevator,0,1,36,0,0,0,0
+273,Queens Plaza - Station,Elevator,0,31,377,0,21,0,0
+276,5 Av/53 St - Station,Escalator,0,3,536,0,31,2,0
+277,7 Av - Station,Escalator,0,1,280,0,0,5,0
+278,Jamaica Center-Parsons/Archer - Station,Elevator,0,0,276,0,10,0,0
+278,Jamaica Center-Parsons/Archer - Station,Escalator,0,8,1401,0,12,9,0
+279,Sutphin Blvd-Archer Av-JFK Airport - Station,Elevator,0,225,134,209,4,0,0
+279,Sutphin Blvd-Archer Av-JFK Airport - Station,Escalator,0,102,534,190,30,0,2
+280,Jamaica Van Wyck - Station,Elevator,0,12,252,0,22,0,0
+280,Jamaica Van Wyck - Station,Escalator,0,9,705,0,0,1,0
+283,Greenpoint Av - Station,Elevator,0,2,214,0,3,0,0
+295,231 St - Station,Elevator,0,11,275,0,0,0,0
+299,Dyckman St - Station,Elevator,0,6,178,0,0,0,0
+300,191 St - Station,Elevator,0,10,523,0,35,4,0
+301,181 St - Station,Elevator,2,10,520,0,39,1,0
+305,137 St-City College - Station,Elevator,0,0,9,0,0,0,0
+306,125 St - Station,Escalator,0,0,419,0,7,3,0
+310,96 St - Station,Elevator,0,4,282,0,0,0,0
+313,72 St - Station,Elevator,0,14,256,0,16,0,0
+314,66 St-Lincoln Center - Station,Elevator,0,10,262,0,14,0,0
+318,34 St-Penn Station - Station,Elevator,0,20,434,0,22,0,0
+327,Chambers St - Station,Elevator,0,18,411,0,0,0,0
+328,Cortlandt St - Station,Elevator,0,164,234,236,59,0,0
+328,Cortlandt St - Station,Escalator,0,1,98,0,0,0,0
+333,Wall St - Station,Escalator,0,213,0,61,0,0,11
+334,Clark St - Station,Elevator,0,5,409,0,15,0,0
+336,Hoyt St - Station,Elevator,0,17,0,22,0,0,0
+341,Eastern Pkwy-Brooklyn Museum - Station,Elevator,0,1,215,0,0,0,0
+345,Crown Hts-Utica Av - Station,Elevator,0,6,268,0,12,0,0
+353,President St-Medgar Evers College - Station,Escalator,0,0,143,0,0,0,0
+356,Church Av - Station,Elevator,0,7,269,0,10,0,0
+359,Flatbush Av-Brooklyn College - Station,Elevator,0,4,135,0,4,0,0
+360,Pelham Bay Park - Station,Elevator,0,8,260,0,18,0,0
+360,Pelham Bay Park - Station,Escalator,0,2,266,0,16,2,0
+363,Westchester Sq-East Tremont Av - Station,Elevator,0,2,67,0,0,0,0
+366,Parkchester - Station,Elevator,0,0,22,0,0,0,0
+366,Parkchester - Station,Escalator,0,1,116,0,26,0,0
+371,Hunts Point Av - Station,Elevator,0,16,412,1,0,0,0
+373,E 149 St - Station,Elevator,0,1,77,0,0,0,0
+379,Mosholu Pkwy - Station,Elevator,0,2,30,0,0,0,0
+382,Fordham Rd - Station,Elevator,0,23,388,0,18,0,0
+387,170 St - Station,Elevator,0,0,177,0,0,0,0
+392,125 St - Station,Elevator,0,4,266,0,16,0,0
+397,86 St - Station,Elevator,0,1,89,0,0,0,0
+399,68 St-Hunter College - Station,Elevator,0,3,69,0,0,0,0
+404,28 St - Station,Elevator,1,55,0,64,0,0,3
+405,23 St - Station,Elevator,0,6,234,0,0,0,0
+414,Bowling Green - Station,Elevator,0,2,284,0,0,0,0
+414,Bowling Green - Station,Escalator,0,4,1272,0,11,0,0
+418,233 St - Station,Elevator,0,18,411,0,0,0,0
+421,Gun Hill Rd - Station,Elevator,0,7,279,0,0,0,0
+421,Gun Hill Rd - Station,Escalator,0,0,281,0,0,5,0
+424,Pelham Pkwy - Station,Elevator,0,16,413,0,0,0,0
+424,Pelham Pkwy - Station,Escalator,0,0,260,0,22,4,0
+426,E 180 St - Station,Elevator,0,22,264,0,0,0,0
+427,West Farms Sq-E Tremont Av - Station,Escalator,0,0,143,0,0,0,0
+430,Simpson St - Station,Elevator,0,3,265,0,18,0,0
+431,Intervale Av - Station,Escalator,0,0,126,0,15,2,0
+434,3 Av-149 St - Station,Elevator,0,9,246,0,30,1,0
+438,135 St - Station,Elevator,0,8,278,0,0,0,0
+444,Gun Hill Rd - Station,Elevator,0,2,142,0,0,0,0
+447,Flushing-Main St - Station,Elevator,0,4,130,0,9,0,0
+447,Flushing-Main St - Station,Escalator,0,0,408,0,16,5,0
+451,Junction Blvd - Station,Elevator,0,11,418,0,0,0,0
+456,61 St-Woodside - Station,Escalator,0,0,116,0,26,1,0
+461,Queensboro Plaza - Station,Elevator,0,5,48,15,0,0,0
+471,34 St-Hudson Yards - Station,Elevator,0,22,518,0,0,0,0
+471,34 St-Hudson Yards - Station,Escalator,0,13,1842,0,60,0,0
+475,96 St - Station,Elevator,0,4,234,0,0,0,0
+475,96 St - Station,Escalator,0,0,1068,0,0,3,0
+476,86 St - Station,Elevator,0,7,231,0,0,0,0
+476,86 St - Station,Escalator,0,1,1544,0,0,2,0
+477,72 St - Station,Elevator,0,12,702,0,0,0,0
+477,72 St - Station,Escalator,0,3,1184,0,0,3,0
+601,"14 St (F,M,1,2,3)/6 Av (L)",Elevator,0,3,227,0,0,0,0
+602,"14 St-Union Sq (L,N,Q,R,4,5,6)",Elevator,0,19,523,0,30,0,0
+602,"14 St-Union Sq (L,N,Q,R,4,5,6)",Escalator,0,5,75,272,0,0,9
+603,"149 St-Grand Concourse (2,4,5)",Elevator,0,0,9,0,0,0,0
+604,"161 St-Yankee Stadium (B,D,4)",Elevator,0,28,588,0,92,7,0
+604,"161 St-Yankee Stadium (B,D,4)",Escalator,0,2,266,0,18,0,0
+605,"168 St (A,C,1)",Elevator,0,19,942,0,40,0,0
+606,"Court Sq (E,G,M,7)",Elevator,0,72,313,153,1,0,1
+606,"Court Sq (E,G,M,7)",Escalator,0,54,1,507,0,0,10
+607,"34 St-Herald Sq (B,D,F,M,N,Q,R)",Elevator,0,107,666,62,23,0,0
+607,"34 St-Herald Sq (B,D,F,M,N,Q,R)",Escalator,0,2,1708,0,0,6,0
+609,"42 St-Bryant Pk (B,D,F,M)/5 Av (7)",Elevator,0,194,0,197,0,0,27
+610,"Grand Central-42 St (S,4,5,6,7)",Elevator,0,221,631,2,24,0,0
+610,"Grand Central-42 St (S,4,5,6,7)",Escalator,0,708,1337,69,80,7,18
+611,"Times Sq-42 St (N,Q,R,S,1,2,3,7)/42 St (A,C,E)",Elevator,0,375,600,272,41,0,54
+611,"Times Sq-42 St (N,Q,R,S,1,2,3,7)/42 St (A,C,E)",Escalator,0,378,428,607,0,1,16
+612,"Lexington Av-53 St (E,M)/51 St (6)",Elevator,0,97,406,48,17,4,0
+612,"Lexington Av-53 St (E,M)/51 St (6)",Escalator,0,182,774,205,60,3,46
+613,"Lexington Av (N,Q,R)/59 St (4,5,6)",Escalator,0,3,938,0,52,8,0
+614,"59 St-Columbus Circle (A,B,C,D,1)",Elevator,0,55,569,99,0,0,0
+614,"59 St-Columbus Circle (A,B,C,D,1)",Escalator,0,50,0,201,0,0,35
+615,New Utrecht Av (N)/62 St (D),Elevator,0,6,350,0,0,0,0
+616,"74-Broadway (7)/Jackson Hts-Roosevelt Av (E,F,M,R)",Elevator,0,22,519,0,31,0,0
+616,"74-Broadway (7)/Jackson Hts-Roosevelt Av (E,F,M,R)",Escalator,0,2,656,0,53,4,0
+617,"Atlantic Av (B,Q,2,3,4,5)/Pacific St (D,N,R)",Elevator,0,88,910,97,45,0,4
+617,"Atlantic Av (B,Q,2,3,4,5)/Pacific St (D,N,R)",Escalator,0,58,143,224,0,0,4
+618,"14 St (A,C,E)/8 Av (L)",Elevator,0,15,525,0,32,0,0
+619,"Broadway-Lafayette St (B,D,F,M)/Bleecker St (6)",Elevator,0,17,698,0,0,0,0
+619,"Broadway-Lafayette St (B,D,F,M)/Bleecker St (6)",Escalator,0,0,143,0,0,0,0
+620,"Court St (R)/Borough Hall (2,3,4,5)",Elevator,0,19,547,0,42,0,0
+620,"Court St (R)/Borough Hall (2,3,4,5)",Escalator,0,0,429,0,0,0,0
+621,"Broadway Junction (A,C,J,L,Z)",Escalator,0,0,429,0,0,0,0
+622,"Brooklyn Bridge-City Hall (4,5,6)/Chambers St (J,Z)",Elevator,0,11,538,0,30,0,0
+623,"Canal St (J,N,Q,R,Z,6)",Elevator,0,12,259,0,15,0,0
+624,"Chambers St (A,C)/WTC (E)/Park Place (2,3)/Cortlandt St (R, W)",Elevator,0,280,103,536,0,0,6
+624,"Chambers St (A,C)/WTC (E)/Park Place (2,3)/Cortlandt St (R, W)",Escalator,0,114,267,29,17,1,1
+625,"Delancey St (F)/Essex St (J,M,Z)",Escalator,0,0,286,0,0,0,0
+627,"Franklin Av (C,S)",Elevator,0,3,265,0,18,0,0
+627,"Franklin Av (C,S)",Escalator,0,0,132,0,11,0,0
+628,"Fulton St (A,C,J,Z,2,3,4,5)",Elevator,0,480,979,254,0,0,3
+628,"Fulton St (A,C,J,Z,2,3,4,5)",Escalator,0,884,429,383,0,0,20
+629,Metropolitan Av (G)/Lorimer St (L),Elevator,0,4,188,0,0,0,0
+630,"Myrtle-Wyckoff Avs (L,M)",Elevator,0,12,417,0,0,0,0
+630,"Myrtle-Wyckoff Avs (L,M)",Escalator,0,0,284,0,2,0,0
+635,South Ferry (1)/Whitehall St (R),Elevator,0,6,222,0,58,0,0
+635,South Ferry (1)/Whitehall St (R),Escalator,0,14,1220,0,196,0,0
+636,"Jay St-MetroTech (A,C,F,R)",Elevator,0,79,555,64,0,0,0
+636,"Jay St-MetroTech (A,C,F,R)",Escalator,0,3,684,0,9,2,0

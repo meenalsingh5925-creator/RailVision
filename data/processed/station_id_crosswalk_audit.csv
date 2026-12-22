@@ -1,0 +1,153 @@
+station_complex_id,station_complex,ridership_name_count,Station Complex MRN,Station Complex Name,infrastructure_name_count,ridership_name,infrastructure_name,ridership_normalized,infrastructure_normalized,name_match_after_cleanup,mapping_status
+2,"['Astoria Blvd (N,W)']",1,2,['Astoria Blvd - Station'],1,"Astoria Blvd (N,W)",Astoria Blvd - Station,ASTORIABLVD,ASTORIABLVD,True,NAME MATCH
+9,"['57 St-7 Av (N,Q,R,W)']",1,9,['57 St-7 Av - Station'],1,"57 St-7 Av (N,Q,R,W)",57 St-7 Av - Station,57ST7AV,57ST7AV,True,NAME MATCH
+10,"['49 St (N,R,W)']",1,10,['49 St - Station'],1,"49 St (N,R,W)",49 St - Station,49ST,49ST,True,NAME MATCH
+26,"['DeKalb Av (B,Q,R)']",1,26,['DeKalb Av - Station'],1,"DeKalb Av (B,Q,R)",DeKalb Av - Station,DEKALBAV,DEKALBAV,True,NAME MATCH
+35,"['59 St (N,R)']",1,35,['59 St - Station'],1,"59 St (N,R)",59 St - Station,59ST,59ST,True,NAME MATCH
+38,['86 St (R)'],1,38,['86 St - Station'],1,86 St (R),86 St - Station,86ST,86ST,True,NAME MATCH
+39,['Bay Ridge-95 St (R)'],1,39,['Bay Ridge-95 St - Station'],1,Bay Ridge-95 St (R),Bay Ridge-95 St - Station,BAYRIDGE95ST,BAYRIDGE95ST,True,NAME MATCH
+42,"['Prospect Park (B,Q,S)']",1,42,['Prospect Park - Station'],1,"Prospect Park (B,Q,S)",Prospect Park - Station,PROSPECTPARK,PROSPECTPARK,True,NAME MATCH
+44,"['Church Av (B,Q)']",1,44,['Church Av - Station'],1,"Church Av (B,Q)",Church Av - Station,CHURCHAV,CHURCHAV,True,NAME MATCH
+51,"['Kings Hwy (B,Q)']",1,51,['Kings Hwy - Station'],1,"Kings Hwy (B,Q)",Kings Hwy - Station,KINGSHWY,KINGSHWY,True,NAME MATCH
+54,"['Sheepshead Bay (B,Q)']",1,54,['Sheepshead Bay - Station'],1,"Sheepshead Bay (B,Q)",Sheepshead Bay - Station,SHEEPSHEADBAY,SHEEPSHEADBAY,True,NAME MATCH
+55,"['Brighton Beach (B,Q)']",1,55,['Brighton Beach - Station'],1,"Brighton Beach (B,Q)",Brighton Beach - Station,BRIGHTONBEACH,BRIGHTONBEACH,True,NAME MATCH
+57,"['W 8 St-NY Aquarium (F,Q)']",1,57,['West 8 St-NY Aquarium - Station'],1,"W 8 St-NY Aquarium (F,Q)",West 8 St-NY Aquarium - Station,W8STNYAQUARIUM,WEST8STNYAQUARIUM,False,REVIEW NAME DIFFERENCE
+58,"['Coney Island-Stillwell Av (D,F,N,Q)']",1,58,['Coney Island-Stillwell Av - Station'],1,"Coney Island-Stillwell Av (D,F,N,Q)",Coney Island-Stillwell Av - Station,CONEYISLANDSTILLWELLAV,CONEYISLANDSTILLWELLAV,True,NAME MATCH
+68,['Bay Pkwy (D)'],1,68,['Bay Pkwy - Station'],1,Bay Pkwy (D),Bay Pkwy - Station,BAYPKWY,BAYPKWY,True,NAME MATCH
+71,['8 Av (N)'],1,71,['8th Ave - Station'],1,8 Av (N),8th Ave - Station,8AV,8THAVE,False,REVIEW NAME DIFFERENCE
+83,"['Woodhaven Blvd (J,Z)']",1,83,['Woodhaven Blvd - Station'],1,"Woodhaven Blvd (J,Z)",Woodhaven Blvd - Station,WOODHAVENBLVD,WOODHAVENBLVD,True,NAME MATCH
+98,"['Flushing Av (M,J)']",1,98,['Flushing Av - Station'],1,"Flushing Av (M,J)",Flushing Av - Station,FLUSHINGAV,FLUSHINGAV,True,NAME MATCH
+101,"['Marcy Av (M,J,Z)']",1,101,['Marcy Av - Station'],1,"Marcy Av (M,J,Z)",Marcy Av - Station,MARCYAV,MARCYAV,True,NAME MATCH
+103,"['Bowery (J,Z)']",1,103,['Bowery - Station'],1,"Bowery (J,Z)",Bowery - Station,BOWERY,BOWERY,True,NAME MATCH
+119,['1 Av (L)'],1,119,['1 Av - Station'],1,1 Av (L),1 Av - Station,1AV,1AV,True,NAME MATCH
+120,['Bedford Av (L)'],1,120,['Bedford Av - Station'],1,Bedford Av (L),Bedford Av - Station,BEDFORDAV,BEDFORDAV,True,NAME MATCH
+123,['Grand St (L)'],1,123,['Grand St - Station'],1,Grand St (L),Grand St - Station,GRANDST,GRANDST,True,NAME MATCH
+135,['Livonia Av (L)'],1,135,['Livonia Av - Station'],1,Livonia Av (L),Livonia Av - Station,LIVONIAAV,LIVONIAAV,True,NAME MATCH
+143,['Inwood-207 St (A)'],1,143,['Inwood-207 St - Station'],1,Inwood-207 St (A),Inwood-207 St - Station,INWOOD207ST,INWOOD207ST,True,NAME MATCH
+145,['190 St (A)'],1,145,['190 St - Station'],1,190 St (A),190 St - Station,190ST,190ST,True,NAME MATCH
+146,['181 St (A)'],1,146,['181 St - Station'],1,181 St (A),181 St - Station,181ST,181ST,True,NAME MATCH
+147,['175 St (A)'],1,147,['175 St - Station'],1,175 St (A),175 St - Station,175ST,175ST,True,NAME MATCH
+151,"['145 St (A,C,B,D)']",1,151,['145 St - Station'],1,"145 St (A,C,B,D)",145 St - Station,145ST,145ST,True,NAME MATCH
+153,"['125 St (A,C,B,D)']",1,153,['125 St - Station'],1,"125 St (A,C,B,D)",125 St - Station,125ST,125ST,True,NAME MATCH
+162,"['50 St (C,E)']",1,162,['50 St - Station'],1,"50 St (C,E)",50 St - Station,50ST,50ST,True,NAME MATCH
+164,"['34 St-Penn Station (A,C,E)']",1,164,['34 St-Penn Station - Station'],1,"34 St-Penn Station (A,C,E)",34 St-Penn Station - Station,34STPENNSTATION,34STPENNSTATION,True,NAME MATCH
+167,"['W 4 St-Wash Sq (A,C,E,B,D,F,M)']",1,167,['W 4 St-Wash Sq - Station'],1,"W 4 St-Wash Sq (A,C,E,B,D,F,M)",W 4 St-Wash Sq - Station,W4STWASHSQ,W4STWASHSQ,True,NAME MATCH
+168,"['Spring St (C,E)']",1,168,['Spring St - Station'],1,"Spring St (C,E)",Spring St - Station,SPRINGST,SPRINGST,True,NAME MATCH
+173,"['High St (A,C)']",1,173,['High St - Station'],1,"High St (A,C)",High St - Station,HIGHST,HIGHST,True,NAME MATCH
+175,"['Hoyt-Schermerhorn Sts (A,C,G)']",1,175,['Hoyt-Schermerhorn - Station'],1,"Hoyt-Schermerhorn Sts (A,C,G)",Hoyt-Schermerhorn - Station,HOYTSCHERMERHORNSTS,HOYTSCHERMERHORN,False,REVIEW NAME DIFFERENCE
+181,"['Utica Av (A,C)']",1,181,['Utica Av - Station'],1,"Utica Av (A,C)",Utica Av - Station,UTICAAV,UTICAAV,True,NAME MATCH
+188,"['Euclid Av (A,C)']",1,188,['Euclid Av - Station'],1,"Euclid Av (A,C)",Euclid Av - Station,EUCLIDAV,EUCLIDAV,True,NAME MATCH
+192,['Rockaway Blvd (A)'],1,192,['Rockaway Blvd - Station'],1,Rockaway Blvd (A),Rockaway Blvd - Station,ROCKAWAYBLVD,ROCKAWAYBLVD,True,NAME MATCH
+195,['Ozone Park-Lefferts Blvd (A)'],1,195,['Ozone Park-Lefferts Blvd - Station'],1,Ozone Park-Lefferts Blvd (A),Ozone Park-Lefferts Blvd - Station,OZONEPARKLEFFERTSBLVD,OZONEPARKLEFFERTSBLVD,True,NAME MATCH
+196,['Aqueduct Racetrack (A)'],1,196,['Aqueduct-Racetrack - Station'],1,Aqueduct Racetrack (A),Aqueduct-Racetrack - Station,AQUEDUCTRACETRACK,AQUEDUCTRACETRACK,True,NAME MATCH
+198,['Howard Beach-JFK Airport (A)'],1,198,['Howard Beach-JFK Airport - Station'],1,Howard Beach-JFK Airport (A),Howard Beach-JFK Airport - Station,HOWARDBEACHJFKAIRPORT,HOWARDBEACHJFKAIRPORT,True,NAME MATCH
+204,['Beach 67 St (A)'],1,204,['Beach 67 St - Station'],1,Beach 67 St (A),Beach 67 St - Station,BEACH67ST,BEACH67ST,True,NAME MATCH
+209,['Far Rockaway-Mott Av (A)'],1,209,['Far Rockaway-Mott Av - Station'],1,Far Rockaway-Mott Av (A),Far Rockaway-Mott Av - Station,FARROCKAWAYMOTTAV,FARROCKAWAYMOTTAV,True,NAME MATCH
+210,['Norwood-205 St (D)'],1,210,['Norwood-205 St - Station'],1,Norwood-205 St (D),Norwood-205 St - Station,NORWOOD205ST,NORWOOD205ST,True,NAME MATCH
+211,"['Bedford Park Blvd (B,D)']",1,211,['Bedford Pk Blvd - Station'],1,"Bedford Park Blvd (B,D)",Bedford Pk Blvd - Station,BEDFORDPARKBLVD,BEDFORDPKBLVD,False,REVIEW NAME DIFFERENCE
+212,"['Kingsbridge Rd (B,D)']",1,212,['Kingsbridge Rd - Station'],1,"Kingsbridge Rd (B,D)",Kingsbridge Rd - Station,KINGSBRIDGERD,KINGSBRIDGERD,True,NAME MATCH
+215,"['Tremont Av (B,D)']",1,215,['Tremont Av - Station'],1,"Tremont Av (B,D)",Tremont Av - Station,TREMONTAV,TREMONTAV,True,NAME MATCH
+221,['21 St-Queensbridge (M)'],1,221,['21 St-Queensbridge - Station'],1,21 St-Queensbridge (M),21 St-Queensbridge - Station,21STQUEENSBRIDGE,21STQUEENSBRIDGE,True,NAME MATCH
+222,['Roosevelt Island (M)'],1,222,['Roosevelt Island - Station'],1,Roosevelt Island (M),Roosevelt Island - Station,ROOSEVELTISLAND,ROOSEVELTISLAND,True,NAME MATCH
+223,"['Lexington Av/63 St (M,Q)']",1,223,['Lexington Av/63 St - Station'],1,"Lexington Av/63 St (M,Q)",Lexington Av/63 St - Station,LEXINGTONAV63ST,LEXINGTONAV63ST,True,NAME MATCH
+224,['57 St (M)'],1,224,['57 St - Station'],1,57 St (M),57 St - Station,57ST,57ST,True,NAME MATCH
+225,"['47-50 Sts-Rockefeller Ctr (B,D,F,M)']",1,225,['47-50 Sts-Rockefeller Ctr - Station'],1,"47-50 Sts-Rockefeller Ctr (B,D,F,M)",47-50 Sts-Rockefeller Ctr - Station,4750STSROCKEFELLERCTR,4750STSROCKEFELLERCTR,True,NAME MATCH
+234,['East Broadway (F)'],1,234,['East Broadway - Station'],1,East Broadway (F),East Broadway - Station,EASTBROADWAY,EASTBROADWAY,True,NAME MATCH
+238,"['Smith-9 Sts (F,G)']",1,238,['Smith-9 Sts - Station'],1,"Smith-9 Sts (F,G)",Smith-9 Sts - Station,SMITH9STS,SMITH9STS,True,NAME MATCH
+240,"['7 Av (F,G)']",1,240,['7 Av - Station'],1,"7 Av (F,G)",7 Av - Station,7AV,7AV,True,NAME MATCH
+243,"['Church Av (F,G)']",1,243,['Church Av - Station'],1,"Church Av (F,G)",Church Av - Station,CHURCHAV,CHURCHAV,True,NAME MATCH
+250,['Kings Hwy (F)'],1,250,['Kings Hwy - Station'],1,Kings Hwy (F),Kings Hwy - Station,KINGSHWY,KINGSHWY,True,NAME MATCH
+254,['Jamaica-179 St (F)'],1,254,['Jamaica-179 St - Station'],1,Jamaica-179 St (F),Jamaica-179 St - Station,JAMAICA179ST,JAMAICA179ST,True,NAME MATCH
+258,"['Briarwood (E,F)']",1,258,['Briarwood - Station'],1,"Briarwood (E,F)",Briarwood - Station,BRIARWOOD,BRIARWOOD,True,NAME MATCH
+259,"['Kew Gardens-Union Tpke (E,F)']",1,259,['Kew Gardens-Union Tpke - Station'],1,"Kew Gardens-Union Tpke (E,F)",Kew Gardens-Union Tpke - Station,KEWGARDENSUNIONTPKE,KEWGARDENSUNIONTPKE,True,NAME MATCH
+261,"['Forest Hills-71 Av (E,F,M,R)']",1,261,['Forest Hills-71 Av - Station'],1,"Forest Hills-71 Av (E,F,M,R)",Forest Hills-71 Av - Station,FORESTHILLS71AV,FORESTHILLS71AV,True,NAME MATCH
+269,"['Northern Blvd (M,R)']",1,269,['Northern Blvd - Station'],1,"Northern Blvd (M,R)",Northern Blvd - Station,NORTHERNBLVD,NORTHERNBLVD,True,NAME MATCH
+273,"['Queens Plaza (E,F,R)']",1,273,['Queens Plaza - Station'],1,"Queens Plaza (E,F,R)",Queens Plaza - Station,QUEENSPLAZA,QUEENSPLAZA,True,NAME MATCH
+276,"['5 Av/53 St (E,F)']",1,276,['5 Av/53 St - Station'],1,"5 Av/53 St (E,F)",5 Av/53 St - Station,5AV53ST,5AV53ST,True,NAME MATCH
+277,"['7 Av (E,B,D)']",1,277,['7 Av - Station'],1,"7 Av (E,B,D)",7 Av - Station,7AV,7AV,True,NAME MATCH
+278,"['Jamaica Center-Parsons/Archer (E,J,Z)']",1,278,['Jamaica Center-Parsons/Archer - Station'],1,"Jamaica Center-Parsons/Archer (E,J,Z)",Jamaica Center-Parsons/Archer - Station,JAMAICACENTERPARSONSARCHER,JAMAICACENTERPARSONSARCHER,True,NAME MATCH
+279,"['Sutphin Blvd-Archer Av-JFK Airport (E,J,Z)']",1,279,['Sutphin Blvd-Archer Av-JFK Airport - Station'],1,"Sutphin Blvd-Archer Av-JFK Airport (E,J,Z)",Sutphin Blvd-Archer Av-JFK Airport - Station,SUTPHINBLVDARCHERAVJFKAIRPORT,SUTPHINBLVDARCHERAVJFKAIRPORT,True,NAME MATCH
+280,['Jamaica-Van Wyck (E)'],1,280,['Jamaica Van Wyck - Station'],1,Jamaica-Van Wyck (E),Jamaica Van Wyck - Station,JAMAICAVANWYCK,JAMAICAVANWYCK,True,NAME MATCH
+283,['Greenpoint Av (G)'],1,283,['Greenpoint Av - Station'],1,Greenpoint Av (G),Greenpoint Av - Station,GREENPOINTAV,GREENPOINTAV,True,NAME MATCH
+295,['231 St (1)'],1,295,['231 St - Station'],1,231 St (1),231 St - Station,231ST,231ST,True,NAME MATCH
+299,['Dyckman St (1)'],1,299,['Dyckman St - Station'],1,Dyckman St (1),Dyckman St - Station,DYCKMANST,DYCKMANST,True,NAME MATCH
+300,['191 St (1)'],1,300,['191 St - Station'],1,191 St (1),191 St - Station,191ST,191ST,True,NAME MATCH
+301,['181 St (1)'],1,301,['181 St - Station'],1,181 St (1),181 St - Station,181ST,181ST,True,NAME MATCH
+305,['137 St-City College (1)'],1,305,['137 St-City College - Station'],1,137 St-City College (1),137 St-City College - Station,137STCITYCOLLEGE,137STCITYCOLLEGE,True,NAME MATCH
+306,['125 St (1)'],1,306,['125 St - Station'],1,125 St (1),125 St - Station,125ST,125ST,True,NAME MATCH
+310,"['96 St (1,2,3)']",1,310,['96 St - Station'],1,"96 St (1,2,3)",96 St - Station,96ST,96ST,True,NAME MATCH
+313,"['72 St (1,2,3)']",1,313,['72 St - Station'],1,"72 St (1,2,3)",72 St - Station,72ST,72ST,True,NAME MATCH
+314,['66 St-Lincoln Center (1)'],1,314,['66 St-Lincoln Center - Station'],1,66 St-Lincoln Center (1),66 St-Lincoln Center - Station,66STLINCOLNCENTER,66STLINCOLNCENTER,True,NAME MATCH
+318,"['34 St-Penn Station (1,2,3)']",1,318,['34 St-Penn Station - Station'],1,"34 St-Penn Station (1,2,3)",34 St-Penn Station - Station,34STPENNSTATION,34STPENNSTATION,True,NAME MATCH
+327,"['Chambers St (1,2,3)']",1,327,['Chambers St - Station'],1,"Chambers St (1,2,3)",Chambers St - Station,CHAMBERSST,CHAMBERSST,True,NAME MATCH
+328,['WTC Cortlandt (1)'],1,328,['Cortlandt St - Station'],1,WTC Cortlandt (1),Cortlandt St - Station,WTCCORTLANDT,CORTLANDTST,False,REVIEW NAME DIFFERENCE
+333,"['Wall St (2,3)']",1,333,['Wall St - Station'],1,"Wall St (2,3)",Wall St - Station,WALLST,WALLST,True,NAME MATCH
+334,"['Clark St (2,3)']",1,334,['Clark St - Station'],1,"Clark St (2,3)",Clark St - Station,CLARKST,CLARKST,True,NAME MATCH
+336,"['Hoyt St (2,3)']",1,336,['Hoyt St - Station'],1,"Hoyt St (2,3)",Hoyt St - Station,HOYTST,HOYTST,True,NAME MATCH
+341,"['Eastern Pkwy-Brooklyn Museum (2,3)']",1,341,['Eastern Pkwy-Brooklyn Museum - Station'],1,"Eastern Pkwy-Brooklyn Museum (2,3)",Eastern Pkwy-Brooklyn Museum - Station,EASTERNPKWYBROOKLYNMUSEUM,EASTERNPKWYBROOKLYNMUSEUM,True,NAME MATCH
+345,"['Crown Hts-Utica Av (3,4)']",1,345,['Crown Hts-Utica Av - Station'],1,"Crown Hts-Utica Av (3,4)",Crown Hts-Utica Av - Station,CROWNHTSUTICAAV,CROWNHTSUTICAAV,True,NAME MATCH
+353,"['President St-Medgar Evers College (2,5)']",1,353,['President St-Medgar Evers College - Station'],1,"President St-Medgar Evers College (2,5)",President St-Medgar Evers College - Station,PRESIDENTSTMEDGAREVERSCOLLEGE,PRESIDENTSTMEDGAREVERSCOLLEGE,True,NAME MATCH
+356,"['Church Av (2,5)']",1,356,['Church Av - Station'],1,"Church Av (2,5)",Church Av - Station,CHURCHAV,CHURCHAV,True,NAME MATCH
+359,"['Flatbush Av-Brooklyn College (2,5)']",1,359,['Flatbush Av-Brooklyn College - Station'],1,"Flatbush Av-Brooklyn College (2,5)",Flatbush Av-Brooklyn College - Station,FLATBUSHAVBROOKLYNCOLLEGE,FLATBUSHAVBROOKLYNCOLLEGE,True,NAME MATCH
+360,['Pelham Bay Park (6)'],1,360,['Pelham Bay Park - Station'],1,Pelham Bay Park (6),Pelham Bay Park - Station,PELHAMBAYPARK,PELHAMBAYPARK,True,NAME MATCH
+363,['Westchester Sq-E Tremont Av (6)'],1,363,['Westchester Sq-East Tremont Av - Station'],1,Westchester Sq-E Tremont Av (6),Westchester Sq-East Tremont Av - Station,WESTCHESTERSQETREMONTAV,WESTCHESTERSQEASTTREMONTAV,False,REVIEW NAME DIFFERENCE
+366,['Parkchester (6)'],1,366,['Parkchester - Station'],1,Parkchester (6),Parkchester - Station,PARKCHESTER,PARKCHESTER,True,NAME MATCH
+371,['Hunts Point Av (6)'],1,371,['Hunts Point Av - Station'],1,Hunts Point Av (6),Hunts Point Av - Station,HUNTSPOINTAV,HUNTSPOINTAV,True,NAME MATCH
+373,['E 149 St (6)'],1,373,['E 149 St - Station'],1,E 149 St (6),E 149 St - Station,E149ST,E149ST,True,NAME MATCH
+379,['Mosholu Pkwy (4)'],1,379,['Mosholu Pkwy - Station'],1,Mosholu Pkwy (4),Mosholu Pkwy - Station,MOSHOLUPKWY,MOSHOLUPKWY,True,NAME MATCH
+382,['Fordham Rd (4)'],1,382,['Fordham Rd - Station'],1,Fordham Rd (4),Fordham Rd - Station,FORDHAMRD,FORDHAMRD,True,NAME MATCH
+387,['170 St (4)'],1,387,['170 St - Station'],1,170 St (4),170 St - Station,170ST,170ST,True,NAME MATCH
+392,"['125 St (4,5,6)']",1,392,['125 St - Station'],1,"125 St (4,5,6)",125 St - Station,125ST,125ST,True,NAME MATCH
+397,"['86 St (4,5,6)']",1,397,['86 St - Station'],1,"86 St (4,5,6)",86 St - Station,86ST,86ST,True,NAME MATCH
+399,['68 St-Hunter College (6)'],1,399,['68 St-Hunter College - Station'],1,68 St-Hunter College (6),68 St-Hunter College - Station,68STHUNTERCOLLEGE,68STHUNTERCOLLEGE,True,NAME MATCH
+404,['28 St (6)'],1,404,['28 St - Station'],1,28 St (6),28 St - Station,28ST,28ST,True,NAME MATCH
+405,['23 St-Baruch College (6)'],1,405,['23 St - Station'],1,23 St-Baruch College (6),23 St - Station,23STBARUCHCOLLEGE,23ST,False,REVIEW NAME DIFFERENCE
+414,"['Bowling Green (4,5)']",1,414,['Bowling Green - Station'],1,"Bowling Green (4,5)",Bowling Green - Station,BOWLINGGREEN,BOWLINGGREEN,True,NAME MATCH
+418,"['233 St (2,5)']",1,418,['233 St - Station'],1,"233 St (2,5)",233 St - Station,233ST,233ST,True,NAME MATCH
+421,"['Gun Hill Rd (2,5)']",1,421,['Gun Hill Rd - Station'],1,"Gun Hill Rd (2,5)",Gun Hill Rd - Station,GUNHILLRD,GUNHILLRD,True,NAME MATCH
+424,"['Pelham Pkwy (2,5)']",1,424,['Pelham Pkwy - Station'],1,"Pelham Pkwy (2,5)",Pelham Pkwy - Station,PELHAMPKWY,PELHAMPKWY,True,NAME MATCH
+426,"['E 180 St (2,5)']",1,426,['E 180 St - Station'],1,"E 180 St (2,5)",E 180 St - Station,E180ST,E180ST,True,NAME MATCH
+427,"['West Farms Sq-E Tremont Av (2,5)']",1,427,['West Farms Sq-E Tremont Av - Station'],1,"West Farms Sq-E Tremont Av (2,5)",West Farms Sq-E Tremont Av - Station,WESTFARMSSQETREMONTAV,WESTFARMSSQETREMONTAV,True,NAME MATCH
+430,"['Simpson St (2,5)']",1,430,['Simpson St - Station'],1,"Simpson St (2,5)",Simpson St - Station,SIMPSONST,SIMPSONST,True,NAME MATCH
+431,"['Intervale Av (2,5)']",1,431,['Intervale Av - Station'],1,"Intervale Av (2,5)",Intervale Av - Station,INTERVALEAV,INTERVALEAV,True,NAME MATCH
+434,"['3 Av-149 St (2,5)']",1,434,['3 Av-149 St - Station'],1,"3 Av-149 St (2,5)",3 Av-149 St - Station,3AV149ST,3AV149ST,True,NAME MATCH
+438,"['135 St (2,3)']",1,438,['135 St - Station'],1,"135 St (2,3)",135 St - Station,135ST,135ST,True,NAME MATCH
+444,['Gun Hill Rd (5)'],1,444,['Gun Hill Rd - Station'],1,Gun Hill Rd (5),Gun Hill Rd - Station,GUNHILLRD,GUNHILLRD,True,NAME MATCH
+447,['Flushing-Main St (7)'],1,447,['Flushing-Main St - Station'],1,Flushing-Main St (7),Flushing-Main St - Station,FLUSHINGMAINST,FLUSHINGMAINST,True,NAME MATCH
+451,['Junction Blvd (7)'],1,451,['Junction Blvd - Station'],1,Junction Blvd (7),Junction Blvd - Station,JUNCTIONBLVD,JUNCTIONBLVD,True,NAME MATCH
+456,['61 St-Woodside (7)'],1,456,['61 St-Woodside - Station'],1,61 St-Woodside (7),61 St-Woodside - Station,61STWOODSIDE,61STWOODSIDE,True,NAME MATCH
+461,"['Queensboro Plaza (7,N,W)']",1,461,['Queensboro Plaza - Station'],1,"Queensboro Plaza (7,N,W)",Queensboro Plaza - Station,QUEENSBOROPLAZA,QUEENSBOROPLAZA,True,NAME MATCH
+471,['34 St-Hudson Yards (7)'],1,471,['34 St-Hudson Yards - Station'],1,34 St-Hudson Yards (7),34 St-Hudson Yards - Station,34STHUDSONYARDS,34STHUDSONYARDS,True,NAME MATCH
+475,['96 St (Q)'],1,475,['96 St - Station'],1,96 St (Q),96 St - Station,96ST,96ST,True,NAME MATCH
+476,['86 St (Q)'],1,476,['86 St - Station'],1,86 St (Q),86 St - Station,86ST,86ST,True,NAME MATCH
+477,['72 St (Q)'],1,477,['72 St - Station'],1,72 St (Q),72 St - Station,72ST,72ST,True,NAME MATCH
+601,"['14 St/6 Av (1,2,3,L,F,M)']",1,601,"['14 St (F,M,1,2,3)/6 Av (L)']",1,"14 St/6 Av (1,2,3,L,F,M)","14 St (F,M,1,2,3)/6 Av (L)",14ST6AV,14ST6AV,True,NAME MATCH
+602,"['14 St-Union Sq (4,5,6,L,N,Q,R,W)']",1,602,"['14 St-Union Sq (L,N,Q,R,4,5,6)']",1,"14 St-Union Sq (4,5,6,L,N,Q,R,W)","14 St-Union Sq (L,N,Q,R,4,5,6)",14STUNIONSQ,14STUNIONSQ,True,NAME MATCH
+603,"['149 St-Grand Concourse (2,4,5)']",1,603,"['149 St-Grand Concourse (2,4,5)']",1,"149 St-Grand Concourse (2,4,5)","149 St-Grand Concourse (2,4,5)",149STGRANDCONCOURSE,149STGRANDCONCOURSE,True,NAME MATCH
+604,"['161 St-Yankee Stadium (4,B,D)']",1,604,"['161 St-Yankee Stadium (B,D,4)']",1,"161 St-Yankee Stadium (4,B,D)","161 St-Yankee Stadium (B,D,4)",161STYANKEESTADIUM,161STYANKEESTADIUM,True,NAME MATCH
+605,"['168 St-Washington Hts (1,A,C)']",1,605,"['168 St (A,C,1)']",1,"168 St-Washington Hts (1,A,C)","168 St (A,C,1)",168STWASHINGTONHTS,168ST,False,REVIEW NAME DIFFERENCE
+606,"['Court Sq-23 St (7,E,F,G)']",1,606,"['Court Sq (E,G,M,7)']",1,"Court Sq-23 St (7,E,F,G)","Court Sq (E,G,M,7)",COURTSQ23ST,COURTSQ,False,REVIEW NAME DIFFERENCE
+607,"['34 St-Herald Sq (B,D,F,M,N,Q,R,W)']",1,607,"['34 St-Herald Sq (B,D,F,M,N,Q,R)']",1,"34 St-Herald Sq (B,D,F,M,N,Q,R,W)","34 St-Herald Sq (B,D,F,M,N,Q,R)",34STHERALDSQ,34STHERALDSQ,True,NAME MATCH
+609,"['42 St-Bryant Pk/5 Av (7,B,D,F,M)']",1,609,"['42 St-Bryant Pk (B,D,F,M)/5 Av (7)']",1,"42 St-Bryant Pk/5 Av (7,B,D,F,M)","42 St-Bryant Pk (B,D,F,M)/5 Av (7)",42STBRYANTPK5AV,42STBRYANTPK5AV,True,NAME MATCH
+610,"['Grand Central-42 St (4,5,6,7,S)']",1,610,"['Grand Central-42 St (S,4,5,6,7)']",1,"Grand Central-42 St (4,5,6,7,S)","Grand Central-42 St (S,4,5,6,7)",GRANDCENTRAL42ST,GRANDCENTRAL42ST,True,NAME MATCH
+611,"['Times Sq-42 St/Port Authority Bus Terminal (1,2,3,7,A,C,E,N,Q,R,W,S)']",1,611,"['Times Sq-42 St (N,Q,R,S,1,2,3,7)/42 St (A,C,E)']",1,"Times Sq-42 St/Port Authority Bus Terminal (1,2,3,7,A,C,E,N,Q,R,W,S)","Times Sq-42 St (N,Q,R,S,1,2,3,7)/42 St (A,C,E)",TIMESSQ42STPORTAUTHORITYBUSTERMINAL,TIMESSQ42ST42ST,False,REVIEW NAME DIFFERENCE
+612,"['Lexington Av/51-53 Sts (6,E,F)']",1,612,"['Lexington Av-53 St (E,M)/51 St (6)']",1,"Lexington Av/51-53 Sts (6,E,F)","Lexington Av-53 St (E,M)/51 St (6)",LEXINGTONAV5153STS,LEXINGTONAV53ST51ST,False,REVIEW NAME DIFFERENCE
+613,"['Lexington Av/59 St (4,5,6,N,R,W)']",1,613,"['Lexington Av (N,Q,R)/59 St (4,5,6)']",1,"Lexington Av/59 St (4,5,6,N,R,W)","Lexington Av (N,Q,R)/59 St (4,5,6)",LEXINGTONAV59ST,LEXINGTONAV59ST,True,NAME MATCH
+614,"['59 St-Columbus Circle (1,A,C,B,D)']",1,614,"['59 St-Columbus Circle (A,B,C,D,1)']",1,"59 St-Columbus Circle (1,A,C,B,D)","59 St-Columbus Circle (A,B,C,D,1)",59STCOLUMBUSCIRCLE,59STCOLUMBUSCIRCLE,True,NAME MATCH
+615,"['62 St/New Utrecht Av (D,N)']",1,615,['New Utrecht Av (N)/62 St (D)'],1,"62 St/New Utrecht Av (D,N)",New Utrecht Av (N)/62 St (D),62STNEWUTRECHTAV,NEWUTRECHTAV62ST,False,REVIEW NAME DIFFERENCE
+616,"['Jackson Hts-Roosevelt Av/74 St-Broadway (7,E,F,M,R)']",1,616,"['74-Broadway (7)/Jackson Hts-Roosevelt Av (E,F,M,R)']",1,"Jackson Hts-Roosevelt Av/74 St-Broadway (7,E,F,M,R)","74-Broadway (7)/Jackson Hts-Roosevelt Av (E,F,M,R)",JACKSONHTSROOSEVELTAV74STBROADWAY,74BROADWAYJACKSONHTSROOSEVELTAV,False,REVIEW NAME DIFFERENCE
+617,"['Atlantic Av-Barclays Ctr (2,3,4,5,B,D,N,Q,R)']",1,617,"['Atlantic Av (B,Q,2,3,4,5)/Pacific St (D,N,R)']",1,"Atlantic Av-Barclays Ctr (2,3,4,5,B,D,N,Q,R)","Atlantic Av (B,Q,2,3,4,5)/Pacific St (D,N,R)",ATLANTICAVBARCLAYSCTR,ATLANTICAVPACIFICST,False,REVIEW NAME DIFFERENCE
+618,"['14 St/8 Av (A,C,E,L)']",1,618,"['14 St (A,C,E)/8 Av (L)']",1,"14 St/8 Av (A,C,E,L)","14 St (A,C,E)/8 Av (L)",14ST8AV,14ST8AV,True,NAME MATCH
+619,"['Broadway-Lafayette St/Bleecker St (6,B,D,F,M)']",1,619,"['Broadway-Lafayette St (B,D,F,M)/Bleecker St (6)']",1,"Broadway-Lafayette St/Bleecker St (6,B,D,F,M)","Broadway-Lafayette St (B,D,F,M)/Bleecker St (6)",BROADWAYLAFAYETTESTBLEECKERST,BROADWAYLAFAYETTESTBLEECKERST,True,NAME MATCH
+620,"['Borough Hall/Court St (2,3,4,5,R)']",1,620,"['Court St (R)/Borough Hall (2,3,4,5)']",1,"Borough Hall/Court St (2,3,4,5,R)","Court St (R)/Borough Hall (2,3,4,5)",BOROUGHHALLCOURTST,COURTSTBOROUGHHALL,False,REVIEW NAME DIFFERENCE
+621,"['Broadway Junction (A,C,J,Z,L)']",1,621,"['Broadway Junction (A,C,J,L,Z)']",1,"Broadway Junction (A,C,J,Z,L)","Broadway Junction (A,C,J,L,Z)",BROADWAYJUNCTION,BROADWAYJUNCTION,True,NAME MATCH
+622,"['Brooklyn Bridge-City Hall/Chambers St (4,5,6,J,Z)']",1,622,"['Brooklyn Bridge-City Hall (4,5,6)/Chambers St (J,Z)']",1,"Brooklyn Bridge-City Hall/Chambers St (4,5,6,J,Z)","Brooklyn Bridge-City Hall (4,5,6)/Chambers St (J,Z)",BROOKLYNBRIDGECITYHALLCHAMBERSST,BROOKLYNBRIDGECITYHALLCHAMBERSST,True,NAME MATCH
+623,"['Canal St (6,J,Z,N,Q,R,W)']",1,623,"['Canal St (J,N,Q,R,Z,6)']",1,"Canal St (6,J,Z,N,Q,R,W)","Canal St (J,N,Q,R,Z,6)",CANALST,CANALST,True,NAME MATCH
+624,"['Chambers St/WTC/Park Place/Cortlandt St (2,3,A,C,E,R,W)']",1,624,"['Chambers St (A,C)/WTC (E)/Park Place (2,3)/Cortlandt St (R, W)']",1,"Chambers St/WTC/Park Place/Cortlandt St (2,3,A,C,E,R,W)","Chambers St (A,C)/WTC (E)/Park Place (2,3)/Cortlandt St (R, W)",CHAMBERSSTWTCPARKPLACECORTLANDTST,CHAMBERSSTWTCPARKPLACECORTLANDTST,True,NAME MATCH
+625,"['Delancey St-Essex St (F,M,J,Z)']",1,625,"['Delancey St (F)/Essex St (J,M,Z)']",1,"Delancey St-Essex St (F,M,J,Z)","Delancey St (F)/Essex St (J,M,Z)",DELANCEYSTESSEXST,DELANCEYSTESSEXST,True,NAME MATCH
+627,"['Franklin Av (C,S)']",1,627,"['Franklin Av (C,S)']",1,"Franklin Av (C,S)","Franklin Av (C,S)",FRANKLINAV,FRANKLINAV,True,NAME MATCH
+628,"['Fulton St (2,3,4,5,A,C,J,Z)']",1,628,"['Fulton St (A,C,J,Z,2,3,4,5)']",1,"Fulton St (2,3,4,5,A,C,J,Z)","Fulton St (A,C,J,Z,2,3,4,5)",FULTONST,FULTONST,True,NAME MATCH
+629,"['Metropolitan Av/Lorimer St (G,L)']",1,629,['Metropolitan Av (G)/Lorimer St (L)'],1,"Metropolitan Av/Lorimer St (G,L)",Metropolitan Av (G)/Lorimer St (L),METROPOLITANAVLORIMERST,METROPOLITANAVLORIMERST,True,NAME MATCH
+630,"['Myrtle-Wyckoff Avs (M,L)']",1,630,"['Myrtle-Wyckoff Avs (L,M)']",1,"Myrtle-Wyckoff Avs (M,L)","Myrtle-Wyckoff Avs (L,M)",MYRTLEWYCKOFFAVS,MYRTLEWYCKOFFAVS,True,NAME MATCH
+635,"['Whitehall St-South Ferry (1,R,W)']",1,635,['South Ferry (1)/Whitehall St (R)'],1,"Whitehall St-South Ferry (1,R,W)",South Ferry (1)/Whitehall St (R),WHITEHALLSTSOUTHFERRY,SOUTHFERRYWHITEHALLST,False,REVIEW NAME DIFFERENCE
+636,"['Jay St-MetroTech (A,C,F,R)']",1,636,"['Jay St-MetroTech (A,C,F,R)']",1,"Jay St-MetroTech (A,C,F,R)","Jay St-MetroTech (A,C,F,R)",JAYSTMETROTECH,JAYSTMETROTECH,True,NAME MATCH

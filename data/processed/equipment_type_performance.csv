@@ -1,0 +1,3 @@
+Equipment Type,equipment_month_records,unique_equipment,total_outages,scheduled_outages,unscheduled_outages,entrapments,avg_24h_availability,total_hours_available,total_hours,weighted_24h_availability_pct
+Elevator,46820,420,151886,78660,73226,14386,96.42934827587935,31781641.90388889,32958896.516666666,96.42811277925382
+Escalator,38351,282,315324,105016,210308,1,92.91573202522513,25074652.916666668,26989877.0,92.90391696363295

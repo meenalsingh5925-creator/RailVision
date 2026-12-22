@@ -1,0 +1,2 @@
+observations,stations,months,ridership_coefficient,p_value,confidence_interval_lower,confidence_interval_upper,r_squared
+14661,152,118,0.1003040609924264,0.0641767358039077,-0.005907527152797659,0.20651564913765047,0.2667054569966065
