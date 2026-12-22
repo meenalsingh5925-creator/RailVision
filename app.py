@@ -261,6 +261,37 @@ hr {
 .rv-footer strong {
     color: #5EEAD4 !important;
 }
+
+/* Strong chart text contrast */
+.js-plotly-plot .plotly text {
+    fill: #FFFFFF !important;
+}
+
+.js-plotly-plot .xtick text,
+.js-plotly-plot .ytick text {
+    fill: #FFFFFF !important;
+    font-weight: 600 !important;
+}
+
+.js-plotly-plot .gtitle {
+    fill: #FFFFFF !important;
+    font-weight: 800 !important;
+}
+
+.js-plotly-plot .legend text {
+    fill: #FFFFFF !important;
+    font-weight: 600 !important;
+}
+
+.js-plotly-plot .axis-title {
+    fill: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+.js-plotly-plot .hoverlayer text {
+    fill: #111827 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
@@ -304,21 +335,72 @@ def fmt(value):
         return "N/A"
     return f"{value:,.0f}"
 
-def chart(fig, height=410):
+def chart(fig, height=430):
     fig.update_layout(
         template="plotly_dark",
-        paper_bgcolor="#14243A",
-        plot_bgcolor="#14243A",
-        font=dict(family="Inter", color="#EAF2FC"),
-        title_font=dict(size=18, color="#FFFFFF"),
-        margin=dict(l=25,r=25,t=65,b=30),
+        paper_bgcolor="#101B2D",
+        plot_bgcolor="#101B2D",
+        font=dict(
+            family="Inter, Arial, sans-serif",
+            size=14,
+            color="#FFFFFF"
+        ),
+        title=dict(
+            font=dict(size=19, color="#FFFFFF"),
+            x=0.02,
+            xanchor="left"
+        ),
+        legend=dict(
+            font=dict(size=13, color="#FFFFFF"),
+            bgcolor="#17263B",
+            bordercolor="#526987",
+            borderwidth=1
+        ),
+        margin=dict(l=65, r=35, t=75, b=65),
         height=height,
-        legend=dict(orientation="h",y=-0.2)
+        hoverlabel=dict(
+            bgcolor="#FFFFFF",
+            bordercolor="#1D4ED8",
+            font=dict(
+                color="#111827",
+                size=14,
+                family="Arial"
+            )
+        ),
+        hovermode="closest"
     )
-    fig.update_xaxes(gridcolor="#304765", color="#D6E2F0")
-    fig.update_yaxes(gridcolor="#304765", color="#D6E2F0")
-    st.plotly_chart(fig,use_container_width=True)
 
+    fig.update_xaxes(
+        title_font=dict(size=14, color="#FFFFFF"),
+        tickfont=dict(size=12, color="#FFFFFF"),
+        gridcolor="#40516B",
+        linecolor="#8CA3BF",
+        zerolinecolor="#64748B",
+        showline=True,
+        automargin=True
+    )
+
+    fig.update_yaxes(
+        title_font=dict(size=14, color="#FFFFFF"),
+        tickfont=dict(size=12, color="#FFFFFF"),
+        gridcolor="#40516B",
+        linecolor="#8CA3BF",
+        zerolinecolor="#64748B",
+        showline=True,
+        automargin=True
+    )
+
+    st.plotly_chart(
+        fig,
+        use_container_width=True,
+        theme=None,
+        config={
+            "displayModeBar": True,
+            "displaylogo": False,
+            "responsive": True
+        }
+    )
+    
 def download(df, filename):
     if not df.empty:
         st.download_button(
