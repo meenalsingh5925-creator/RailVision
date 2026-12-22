@@ -1,33 +1,38 @@
-# RAILVISION
+# RailVision
 ## Railway Network Intelligence & Infrastructure Reliability Platform
 
-RailVision is a data analytics project focused on railway passenger demand, infrastructure availability, operational reliability, maintenance review priorities, and demand forecasting.
+An advanced railway analytics platform focused on understanding
+railway network performance, passenger demand, service reliability,
+infrastructure availability, and maintenance priorities.
 
-### Key Modules
-- Passenger Ridership Analysis
-- Geographic Network Analysis
-- Elevator & Escalator Availability
-- Infrastructure Data Quality Auditing
-- Maintenance Review Priority Model
-- Passenger Demand Forecasting
-- Capacity and Demand Scenario Analysis
-- Interactive Business Intelligence Dashboard
+## Project Objectives
+- Analyse railway station ridership.
+- Evaluate railway service reliability.
+- Study elevator and escalator availability.
+- Identify geographic performance patterns.
+- Develop explainable maintenance priority scores.
+- Explore passenger demand forecasting.
+- Build interactive analytical dashboards.
 
-### Technology Stack
-Python | Pandas | NumPy | SQL | Scikit-learn | Looker Studio | GitHub
+## Technology Stack
+- Python
+- Pandas
+- NumPy
+- SQL
+- PostgreSQL
+- GeoPandas
+- Scikit-learn
+- Power BI
 
-### Project Structure
-- `data/` – Raw, processed and external datasets
-- `notebooks/` – Analysis notebooks
-- `scripts/` – Python scripts
-- `sql/` – SQL queries
-- `dashboard/` – Dashboard resources
-- `models/` – Analytical models
-- `reports/` – Quality reports and executive summaries
-- `config/` – Project configuration
+## Project Structure
+- config
+- data
+- scripts
+- notebooks
+- sql
+- dashboard
+- models
+- reports
 
-### Important Notes
-Forecasts and scenario indicators are analytical planning tools, not real-time operational predictions or verified capacity-utilisation measurements.
-
-### Project Status
-Developed as a railway network analytics and infrastructure reliability portfolio project.
+## Project Status
+Currently in development.
